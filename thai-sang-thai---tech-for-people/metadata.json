@@ -1,0 +1,9 @@
+
+{
+  "name": "Thai Sang Thai - Tech for People",
+  "description": "A digital platform to empower the grassroots ('คนตัวเล็ก') through debt relief tools and skill-to-job matching, driven by Thai Sang Thai ideology.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
